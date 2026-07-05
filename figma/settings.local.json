@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(python3 -c \"import PIL; print\\('PIL', PIL.__version__\\)\")"
+    ]
+  }
+}

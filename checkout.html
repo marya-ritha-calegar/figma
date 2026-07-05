@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I ❤ PIZZA — Finalizar compra</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="site-header header--title">
+      <img src="logo.png" alt="" class="logo33">
+      <h1 class="page-title">Carrinho</h1>
+    </header>
+
+    <main class="checkout">
+
+      <div class="checkout__row">
+        <label for="endereco">endereço para entrega:</label>
+        <div class="address">
+          <input type="text" id="endereco" name="endereco" value="rua petit 195, bairro boa vista">
+          <button class="edit-btn" type="button" aria-label="editar endereço">✏️</button>
+        </div>
+      </div>
+
+      <div class="checkout__row cupom">
+        <label for="cupom">cupom promocional:</label>
+        <input type="text" id="cupom" name="cupom" placeholder="digite o seu cupom">
+      </div>
+
+      <div class="checkout__row">
+        <label>forma de pagamento:</label>
+        <div class="pay">
+          <label class="pay__opt pay__opt--pix">
+            <input type="radio" name="pagamento" value="pix" hidden>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l4 4-4 4-4-4 4-4zm-6 6l4 4-4 4-4-4 4-4zm12 0l4 4-4 4-4-4 4-4zm-6 6l4 4-4 4-4-4 4-4z"/>
+            </svg>
+            PIX
+          </label>
+          <label class="pay__opt">
+            <input type="radio" name="pagamento" value="credito" hidden>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+            Crédito
+          </label>
+          <label class="pay__opt">
+            <input type="radio" name="pagamento" value="debito" hidden>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+            Débito
+          </label>
+        </div>
+      </div>
+
+      <div class="cart__total">
+        <span>total da compra:</span>
+        <b>R$82,98</b>
+      </div>
+
+      <div class="cart__actions">
+        <a class="btn-dark btn-dark--orange" href="index.html">confirmar compra</a>
+      </div>
+  
+    </main>
+
+  </div>
+</body>
+</html>

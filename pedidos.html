@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I ❤ PIZZA — Carrinho</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="site-header header--title">
+      <img src="logo.png" alt="" class="logo">
+      </a>
+      <h1 class="page-title">Carrinho</h1>
+    </header>
+
+    <main class="cart">
+
+      <article class="cart__item">
+        <div class="cart__thumb"><img src="pedido.pc.png" alt="" class="pedidopc"></div>
+        <div class="cart__name">pizza de camarão</div>
+        <div class="cart__price">R$76,99</div>
+        <div class="qty">
+          quantidade:
+          <span class="qty__box">
+            <input type="number" min="1" value="1" aria-label="quantidade pizza de camarão">
+            <button class="qty__plus" type="button" aria-label="aumentar">+</button>
+          </span>
+        </div>
+        <button class="trash" type="button" aria-label="remover item">🗑️</button>
+      </article>
+
+      <article class="cart__item">
+        <div class="cart__thumb"><img src="guarana.png" alt="" class="guarana"></div>
+        <div class="cart__name">guaraná lata</div>
+        <div class="cart__price">R$5,99</div>
+        <div class="qty">
+          quantidade:
+          <span class="qty__box">
+            <input type="number" min="1" value="1" aria-label="quantidade guaraná lata">
+            <button class="qty__plus" type="button" aria-label="aumentar">+</button>
+          </span>
+        </div>
+        <button class="trash" type="button" aria-label="remover item">🗑️</button>
+      </article>
+
+      <div class="cart__total">
+        <span>total da compra:</span>
+        <b>R$82,98</b>
+      </div>
+
+      <div class="cart__actions">
+        <a class="btn-dark btn-dark--orange" href="checkout.html">confirmar compra</a>
+      </div>
+
+    </main>
+
+  </div>
+</body>
+</html>

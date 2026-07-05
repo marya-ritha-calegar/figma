@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I ❤ PIZZA — Busca</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="site-header header--grade">
+      <img src="logo.png" alt="" class="logo">
+      <h1 class="page-title">Busca</h1>
+
+      <form class="search" action="busca.html" method="get" role="search">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+        </svg>
+        <input type="search" name="q" value="pizza" placeholder="pesquise o produto desejado">
+      </form>
+
+      <button class="icon-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="4" y1="7" x2="20" y2="7"></line><circle cx="9" cy="7" r="2.4" fill="#e9e9e9"></circle>
+          <line x1="4" y1="14" x2="20" y2="14"></line><circle cx="15" cy="14" r="2.4" fill="#e9e9e9"></circle>
+        </svg>
+        Filtrar
+      </button>
+    </header>
+
+    <main class="grade">
+      <p class="grade__result">Resultados da busca por <b>"pizza"</b> — 4 itens encontrados</p>
+      <div class="grade__grid">
+        <a class="card" href="produto.html">
+          <div class="card__thumb">🍕</div>
+          <div class="card__name">pizza de calabresa</div>
+          <div class="card__price">R$44,99</div>
+        </a>
+        <a class="card" href="produto.html">
+          <div class="card__thumb">🍕</div>
+          <div class="card__name">pizza suprema</div>
+          <div class="card__price">R$80,00</div>
+        </a>
+        <a class="card" href="produto.html">
+          <div class="card__thumb">🍕</div>
+          <div class="card__name">pizza de camarão</div>
+          <div class="card__price">R$76,99</div>
+        </a>
+        <a class="card" href="produto.html">
+          <div class="card__thumb">🍕</div>
+          <div class="card__name">pizza vegetariana</div>
+          <div class="card__price">R$50,00</div>
+        </a>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>
